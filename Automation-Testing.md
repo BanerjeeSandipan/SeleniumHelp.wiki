@@ -1,7 +1,5 @@
 Welcome to the SeleniumHelp wiki!
 
-## **Automation Testing**
-
 This will be all about Automating a webpage using Selenium-WebDriver, TestNG, Jenkins and Docker.
 
 ###   **Selenium** - Software Testing Framework. 
